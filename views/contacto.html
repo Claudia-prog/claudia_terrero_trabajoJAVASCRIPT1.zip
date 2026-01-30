@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.css" />
+    <link rel="stylesheet" href="../css/contacto.css">
+    <link rel="icon" href="../images/logo.png">
+    <title>Stradivarius España</title>
+</head>
+<body>
+    <!--Barra de navegación-->
+    <header>
+        <img src="../images/str-logo-white.svg" alt="logo de la empresa" width="198" height="32">
+        <nav>
+            <ul>
+                <li><a class="inicio" href="../index.html">Inicio</a></li>
+                <li><a class= "productos" href="productos.html">Productos</a></li>
+                <li><a class="presupuestos" href="presupuesto.html">Presupuestos</a></li>
+                <li><a class="contacto" href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <input type="text" name="buscar" id="buscar" placeholder="Busca por producto, colección...">
+    </header>
+    <div class="info-map">
+            <!--Los datos de contacto y ubicación de la empresa-->
+            <div class="informacion">
+                <p class="grande">Stradivarius- Sevilla Casco Antiguo</p>
+                <p>Calle Tetuán, 11, Casco Antiguo, Sevilla, Andalucía 41001, España</p>
+                <p>Teléfono: +34 954215651</p>
+                <p class="horario">Horario:</p>
+                <ul class="list-horario">
+                    <li>L-S: 10:00-22:00</li>
+                    <li>D:10:00-21:00</li>
+                </ul>
+                <p class="servicios">Servicios de tienda:</p>
+                <ul class="list-servicios">
+                    <li>Recogida en tienda (Click & Collect)</li>
+                    <li>Cambios y devoluciones en tienda</li>
+                    <li>Probadores disponibles</li>
+                    <li>Pago con tarjeta, móvil y efectivo</li>
+                    <li>Disponibilidad de tallas en tiempo real (según web)</li>
+                </ul>
+            </div>
+            <!--Mapa que calcula la ruta desde la empresa hasta la ubicación del cliente-->
+            <div>
+                <div id="map"></div>
+            </div>
+        </div>
+    <!--Footer-->
+    <footer>
+        <div>
+            <ul class="aviso-legal">
+                <li class="">AVISO LEGAL</li>
+                <li>Política de privacidad</li>
+                <li>Política de cookies</li>
+                <li>Preferencias de cookies</li>
+                <li>Política de uso aceptable</li>
+                <li>Información sobre la protección de datos</li>
+                <li>Términos y condiciones de venta</li>
+                <li>Términos y condiciones de Pandora Club</li>
+                <li>Política de derechos humanos</li>
+                <li>Plataforma ODR</li>
+                <li>Información del fabricante e importador</li>
+            </ul>
+        </div>
+        <div class="p-iconos">
+            <div>
+                <p class="blanco">Calle Tetuán 11, Casco Antiguo, Sevilla, Andalucía 41001, España</p>
+            </div>
+            <div class="iconos">
+                <a href="https://www.instagram.com/stradivarius/" >
+                    <img src="../images/instagram-svgrepo-com(3).svg" alt="icono del instagram" width="800" height="800">
+                </a>
+                <a href="https://www.youtube.com/stradivas">
+                    <img src="../images/youtube-svgrepo-com(1).svg" alt="icono del youtube" width="800" height="800">
+                </a>
+                <a href="https://www.facebook.com/stradivas/">
+                    <img src="../images/facebook-svgrepo-com(1).svg" alt="icono del facebook" width="800" height="800">
+                </a>
+                <a href="https://x.com/stradivarius">
+                    <img src="../images/twitter-svgrepo-com.svg" alt="icono del twitter" width="800" height="800">
+                </a> 
+                <a href="https://es.pinterest.com/ideas/stradivarius/911841659203/">
+                    <img src="../images/pinterest-svgrepo-com(1).svg" alt="icono del pinterest" width="800" height="800">
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.js"></script>
+    <script src="../js/contacto.js"></script>
+</body>
+</html>

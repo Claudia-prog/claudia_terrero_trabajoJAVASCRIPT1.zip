@@ -1,0 +1,32 @@
+[
+  {
+    "img": "images/05065705301-a15.webp",
+    "alt": "modelo con jersey blanco",
+    "nombre": "Jersey blanco",
+    "precio": "15,55 €"
+  },
+  {
+    "img": "images/19851670102-60-a15.webp",
+    "alt": "modelo con botas cowboy de piel marrón",
+    "nombre": "Botas cowboy piel",
+    "precio": "69,99 €"
+  },
+  {
+    "img": "images/05106434004-a15.webp",
+    "alt": "modelo con gorro de lana gris",
+    "nombre": "Gorro de lana gris",
+    "precio": "9,99 €"
+  },
+  {
+    "img": "images/06781976001-a15.webp",
+    "alt": "modelo con tops de brillo",
+    "nombre": "Tops de brillo",
+    "precio": "17,99 €"
+  },
+  {
+    "img": "images/03709911001-a1.webp",
+    "alt": "modelo con bolso negro",
+    "nombre": "Bolso negro",
+    "precio": "21,51 €"
+  }
+]

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/presupuesto.css">
+    <link rel="icon" href="../images/logo.png">
+    <title>Stradivarius España</title>
+</head>
+<body>
+    <!--Barra de navegación-->
+    <header>
+        <img src="../images/str-logo-white.svg" alt="logo de la empresa" width="198" height="32">
+        <nav>
+            <ul>
+                <li><a class="inicio" href="../index.html">Inicio</a></li>
+                <li><a class= "productos" href="productos.html">Productos</a></li>
+                <li><a class="presupuestos" href="presupuesto.html">Presupuestos</a></li>
+                <li><a class="contacto" href="contacto.html"> Contacto</a></li>
+            </ul>
+        </nav>
+        <input type="text" class="buscar" name="buscar" id="buscar" placeholder="Busca por producto, colección...">
+    </header>
+    <section>
+        <!--El carrito de compras con su selección de tres productos, sus extras, sus descuentos y su total-->
+        <div class="carrito-de-compras">
+            <div>
+                <h1>Carrito de compras</h1>
+                <div class="selecciona">
+                    <label for="seleccion-producto">Seleciona un producto:</label>
+                    <select name="seleccion-producto" id="seleccion-producto">
+                        <option value="">Selecciona un producto</option>
+                        <option value="Collar largo sol:12.99">Collar largo sol - 12,99€</option>
+                        <option value="Mono largo terciopelo cinturón:35.99">Mono largo terciopelo cinturón - 35,99€</option>
+                        <option value="Vestido lencero corto encaje:29.99">Vestido lencero corto encaje - 29,99€</option>
+                    </select>
+                    <button id="añadir-al-carrito">Añadir al carrito</button>
+                </div>
+            </div>
+
+            <div class="extra">
+                <h2 class="titulo-extras">Extras</h2>
+                <div class="los-extras">
+                    <label>
+                        <input type="checkbox" class="checkbox-extra" value="Embalaje especial:2">Embalaje especial 2€
+                    </label>
+                    <label>
+                        <input type="checkbox" class="checkbox-extra" value="Tarjera regalo:5">Tarjera regalo 5€
+                    </label>
+                    <label>
+                        <input type="checkbox" class="checkbox-extra" value="Entrega rapida:10">Entrega rapida 10€
+                    </label>
+                </div>
+            </div>
+
+            <div class="carrito" id="contenedor-carrito">
+                <h2 class="titulo-carrito">Carrito</h2>
+                <div class=carri id="articulos-carrito"></div>
+            </div>
+
+            <div class="descuento">
+                <h2 class="titulo-descuento">Descuento</h2>
+                <div class="los-descuentos">
+                    <label>
+                        <input type="radio" class="radio" name="descuento" value=0>Entrega en dos días 0%
+                    </label>
+                    <label>
+                        <input type="radio" class= "radio" name="descuento" value="0.1">Entrega en cuatro días 10%
+                    </label>
+                    <label>
+                        <input type="radio" class="radio" name="descuento" value="0.2">Entrega en 7 días 20%
+                    </label>
+                </div>
+            </div>
+
+            <p class="total" id="total-final">Total final: 0€</p>
+ 
+            
+        </div>
+        <!--Formulario-->
+        <div>
+            <form id="myform" name=myform action="#" method="get" target="_self">
+                <ul class="form">
+                    <li>
+                        <label class="labels" for="nombre">Nombre</label>
+                        <input type="text" class="input-form" id="nombre" name="nombre" placeholder="Escriba su nombre">
+                        <span class="error" id="nombreError"></span>
+                    </li>
+                    <li>
+                        <label class="labels" for="apellidos">Apellidos</label>
+                        <input type="text" class="input-form" id="apellidos" name="apellidos" placeholder="Escriba sus apellidos">
+                        <span class="error" id="apellidosError"></span>
+                    </li>
+                    <li>
+                        <label class="labels" for="email">Correo electrónico</label>
+                        <input type="email" class="input-form" id="email" name="email" placeholder="Escriba su correo electrónico">
+                        <span class="error" id="emailError"></span>
+                    </li>
+                    <li>
+                        <label class="labels" for="teléfono">Telefono</label>
+                        <input type="tel" class="input-form" id="telefono" name="telefono" placeholder="Escriba su teléfono">
+                        <span class="error" id="telefonoError"></span>
+                    </li>
+                    <li>
+                        <label class="labels" for="message">Mensaje</label>
+                        <textarea rows="6" id="message" placeholder="Escriba aquí su mensaje"></textarea>
+                    </li>
+                    <li class="politica_priv">
+                        <label class="politica" for="politica_privacidad">Política de privacidad</label>
+                        <input class="checkbox" type="checkbox" id="politica_privacidad" name="casilla" value="politica_privacidad" checked>
+                    </li>
+                    <li>
+                        <button class="button-form" type="reset">Borrar</button>
+                        <button class="button-form" type="submit">Enviar</button>
+                    </li>
+                </ul>
+            </form>
+        </div>
+    </section>
+    <!--Footer-->
+    <footer>
+        <div>
+            <ul class="aviso-legal">
+                <li class="">AVISO LEGAL</li>
+                <li>Política de privacidad</li>
+                <li>Política de cookies</li>
+                <li>Preferencias de cookies</li>
+                <li>Política de uso aceptable</li>
+                <li>Información sobre la protección de datos</li>
+                <li>Términos y condiciones de venta</li>
+                <li>Términos y condiciones de Pandora Club</li>
+                <li>Política de derechos humanos</li>
+                <li>Plataforma ODR</li>
+                <li>Información del fabricante e importador</li>
+            </ul>
+        </div>
+        <div class="p-iconos">
+            <div>
+                <p class="blanco">Calle Tetuán 11, Casco Antiguo, Sevilla, Andalucía 41001, España</p>
+            </div>
+            <div class="iconos">
+                <a href="https://www.instagram.com/stradivarius/" >
+                    <img src="../images/instagram-svgrepo-com(3).svg" alt="icono del instagram" width="800" height="800">
+                </a>
+                <a href="https://www.youtube.com/stradivas">
+                    <img src="../images/youtube-svgrepo-com(1).svg" alt="icono del youtube" width="800" height="800">
+                </a>
+                <a href="https://www.facebook.com/stradivas/">
+                    <img src="../images/facebook-svgrepo-com(1).svg" alt="icono del facebook" width="800" height="800">
+                </a>
+                <a href="https://x.com/stradivarius">
+                    <img src="../images/twitter-svgrepo-com.svg" alt="icono del twitter" width="800" height="800">
+                </a> 
+                <a href="https://es.pinterest.com/ideas/stradivarius/911841659203/">
+                    <img src="../images/pinterest-svgrepo-com(1).svg" alt="icono del pinterest" width="800" height="800">
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="../js/presupuesto.js"></script>
+</body>
+</html>
+
+
+
+
+
+
